@@ -1,5 +1,5 @@
 {
-    "version": 1,
+    "version": 2,
     "apps": [
         {"name": "Mail", "urlScheme": "message://", "relevance": 1},
         {"name": "Messages", "urlScheme": "messages://", "relevance": 1},
@@ -9,6 +9,7 @@
         {"name": "Spotify", "urlScheme": "spotify://", "relevance": 1},
         
         {"name": "Calendar", "urlScheme": "calshow://", "relevance": 2},
+        {"name": "Brave", "urlScheme": "brave://", "relevance": 2},
         {"name": "Maps", "urlScheme": "map://", "relevance": 2},
         {"name": "Notes", "urlScheme": "mobilenotes://", "relevance": 2},
         {"name": "Photos", "urlScheme": "photos-redirect://", "relevance": 2},
@@ -21,6 +22,12 @@
         {"name": "Zoom", "urlScheme": "zoomus://", "relevance": 2},
 
         {"name": "Apple Music", "urlScheme": "music://", "relevance": 3},
+        {"name": "!Camera", "urlScheme": "com.andyworks.camera://", "relevance": 3},
+        {"name": "!Habits", "urlScheme": "com.andyworks.streaks://", "relevance": 3},
+        {"name": "!Calculator", "urlScheme": "com.andyworks.calculator://", "relevance": 3},
+        {"name": "!Timer", "urlScheme": "com.andyworks.timer://", "relevance": 3},
+        {"name": "!Weather", "urlScheme": "com.andyworks.weather://", "relevance": 3},
+        {"name": "!Vibes", "urlScheme": "com.andyworks.vibes://", "relevance": 3},
         {"name": "Contacts", "urlScheme": "contacts://", "relevance": 3},
         {"name": "Files", "urlScheme": "shareddocuments://", "relevance": 3},
         {"name": "Shortcuts", "urlScheme": "shortcuts://", "relevance": 3},
